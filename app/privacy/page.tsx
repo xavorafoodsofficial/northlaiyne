@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: `How ${site.productName} collects, uses, stores, and deletes information, including TikTok advertiser data.`,
+  description: `How ${site.productName} collects and uses information. The TikTok app reads and manages our own campaigns, ad groups, and ads, and reads our advertiser account.`,
   alternates: { canonical: "/privacy/" },
 };
 

@@ -2,7 +2,7 @@
 
 Public website for a TikTok for Business developer application at [northlaiyne.com](https://northlaiyne.com). It is a static [Next.js](https://nextjs.org/) site, so it deploys on the free tiers of Vercel and Netlify.
 
-The domain, product name, and contact emails are set. The legal name, address, jurisdiction, and hosting provider are still placeholders in `lib/site.ts`. TikTok review rejects a site that still says `[Legal entity name]`. Replace those, confirm the data list matches the permissions you actually request, and confirm the mailboxes `privacy@northlaiyne.com` and `support@northlaiyne.com` exist, then deploy.
+The domain, product name, and contact emails are set. The legal name, address, jurisdiction, and hosting provider are still placeholders in `lib/site.ts`. TikTok review rejects a site that still says `[Legal entity name]`. Replace those, confirm the data list matches the permissions you actually request, and confirm the mailboxes `info@northlaiyne.com` and `support@northlaiyne.com` exist, then deploy.
 
 This is a starting policy for a business advertising workspace. Have someone responsible for the company read it before you submit it. The statements have to stay true of the real app.
 
@@ -14,7 +14,7 @@ Edit `lib/site.ts`.
 | --- | --- |
 | `legalName` | The company name on the TikTok developer account |
 | `domain` and `siteUrl` | Set to `https://northlaiyne.com` |
-| `privacyEmail` | `privacy@northlaiyne.com` — mailbox must exist and be read |
+| `privacyEmail` | `info@northlaiyne.com` — mailbox must exist and be read |
 | `supportEmail` | `support@northlaiyne.com` — mailbox must exist and be read |
 | `addressLines` | A real business address |
 | `jurisdiction` | The state or country whose law should govern the terms |

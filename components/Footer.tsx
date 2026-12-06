@@ -7,7 +7,7 @@ export function Footer() {
       <div className="wrap footer-inner">
         <div>
           <h2>{site.productName}</h2>
-          <p>A business workspace for advertising accounts the customer already controls.</p>
+          <p>We read and manage our own campaigns, ad groups, and ads.</p>
         </div>
         <div>
           <h2>Policies</h2>

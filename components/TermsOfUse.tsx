@@ -20,18 +20,12 @@ export function TermsOfUse() {
 
       <h2>1. The Service</h2>
       <p>
-        {site.productName} is a workspace for businesses. Depending on the features available to your organization, you can:
+        {site.productName} uses its TikTok Business developer app only for the {site.productName} advertiser account.
+        With the campaign and ads permissions, we read and manage our own campaigns, ad groups, and ads, and we read
+        the advertiser account those ads belong to. We do not manage ads for any other business.
       </p>
-      <ul>
-        <li>connect TikTok advertiser accounts you are allowed to manage;</li>
-        <li>create, update, pause, and review campaigns, ad groups, and ads on those accounts;</li>
-        <li>create and read audiences, and upload a customer list only when you choose to;</li>
-        <li>read performance reports; and</li>
-        <li>work with pixels, events, creative previews, commerce campaigns, and billing tools when those features are enabled for your organization and you take the action.</li>
-      </ul>
       <p>
-        TikTok delivers the ads and bills media spend to the TikTok ad account. {site.productName} does not guarantee
-        impressions, sales, or any return on ad spend. Features may be added or removed.
+        TikTok delivers the ads. {site.productName} does not guarantee impressions, sales, or any return on ad spend.
       </p>
 
       <h2>2. Eligibility</h2>
@@ -43,37 +37,16 @@ export function TermsOfUse() {
 
       <h2>3. Accounts</h2>
       <p>
-        You must give accurate registration information and keep it current. You are responsible for your password
-        and for activity under your login. Tell us at <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a> if
-        you believe the account is compromised. We may suspend access that we reasonably believe is unauthorized or that breaks these Terms.
-        Organization administrators control membership, connected accounts, content, and billing for their organization.
+        This website does not ask you to create an account. If you email us, use an address you can still reach.
       </p>
 
-      <h2>4. Connecting TikTok</h2>
-      <h3>4.1 Your authorization</h3>
+      <h2>4. TikTok advertising</h2>
       <p>
-        You may connect only advertiser accounts you are allowed to manage. You authorize the connection on TikTok’s own screen.
-        You will not share your TikTok password with {site.productName}. We do not ask you to.
-      </p>
-      <p>You represent that:</p>
-      <ul>
-        <li>you have the right to grant this access and to instruct {site.productName} to act on the account;</li>
-        <li>any customer list, event data, or other data you ask us to send to TikTok was collected and shared in compliance with law and with TikTok’s policies; and</li>
-        <li>you, not {site.productName}, are the advertiser responsible for the content, targeting, budget, and legality of campaigns you publish.</li>
-      </ul>
-      <h3>4.2 Platform rules</h3>
-      <p>
-        Your campaigns must follow TikTok’s advertising policies and the TikTok for Business terms that apply to your ad account.
-        Our use of TikTok data is limited to the <Link href="/privacy/#tiktok-data">Privacy Policy</Link>.
-        We do not sell TikTok data and we do not use it to train general-purpose AI models.
-        {site.productName} is not responsible for TikTok’s availability, decisions, or the charges TikTok bills to your ad account.
-      </p>
-      <h3>4.3 Revoking access</h3>
-      <p>
-        An administrator may disconnect TikTok in the Service at any time. You may also remove {site.productName} in
-        TikTok for Business or TikTok Business Center from the authorized applications or partners for that advertiser account.
-        Disconnecting stops new access. It does not cancel campaigns already running in TikTok, and it does not by itself
-        delete records stored in your workspace. Deletion is described in the Privacy Policy.
+        {site.productName} may use the TikTok API for Business to manage campaigns, ad groups, and ads on our own
+        advertiser account. That use is also covered by TikTok’s terms. We do not use that access to advertise for
+        anyone else. What we do with the advertising data is described in the{" "}
+        <Link href="/privacy/#tiktok-advertising">Privacy Policy</Link>.
+        {site.productName} is not responsible for TikTok’s availability, decisions, or charges.
       </p>
 
       <h2>5. Customer content</h2>
@@ -125,9 +98,8 @@ export function TermsOfUse() {
         method we provide in the Service. Unless we agree otherwise in writing, fees already paid are not refunded.
       </p>
       <p>
-        Ad spend, pixel costs, and other media charges are billed by TikTok to your ad account, not by {site.productName},
-        unless we expressly say otherwise in an order. You authorize us and our payment processor to charge the payment method
-        you provide for {site.productName} fees only.
+        Ad spend and other media charges are billed by TikTok, not by {site.productName}, unless we expressly say
+        otherwise in an order.
       </p>
 
       <h2>10. Privacy</h2>
@@ -139,7 +111,7 @@ export function TermsOfUse() {
 
       <h2>11. Termination</h2>
       <p>
-        You may stop using the Service at any time and may request account deletion by emailing {site.privacyEmail}.
+        You may stop using the Service at any time. To ask a question about your information, or to see or delete your account, email info@northlaiyne.com.
         We may suspend or end access if you materially breach these Terms, if the law requires it, or if we discontinue the Service.
         Sections that should survive by their nature, including intellectual property, disclaimers, limits of liability, indemnity, and governing law, survive.
         Closing your account does not cancel campaigns or charges that already exist in TikTok.
@@ -169,7 +141,7 @@ export function TermsOfUse() {
       <p>
         You will defend and indemnify {site.legalName} and its affiliates, officers, directors, employees, and agents against claims,
         damages, losses, and reasonable attorneys’ fees arising out of your Customer Content, your campaigns and ad accounts,
-        your violation of these Terms, or your violation of law or of someone else’s rights, including the rights of a person whose data you upload.
+        your violation of these Terms, or your violation of law or of someone else’s rights.
       </p>
 
       <h2>15. Governing law</h2>
