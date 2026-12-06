@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Home",
   description:
-    "northlaiyne is a workspace for planning, publishing, and measuring advertising on accounts a business already controls.",
+    "Northlaiyne is a workspace for planning, publishing, and measuring advertising on accounts a business already controls.",
   alternates: { canonical: "/" },
 };
 
@@ -38,14 +38,13 @@ export default function HomePage() {
               platform’s own authorization screen and can be turned off at any time.
             </p>
             <div className="btn-row">
-              <Link className="btn btn-primary" href="/landing/">See the product</Link>
-              <Link className="btn btn-ghost" href="/privacy/">Privacy Policy</Link>
+              <Link className="btn btn-primary" href="/privacy/">Privacy Policy</Link>
             </div>
           </div>
           <figure className="hero-shot">
             <img
               src="/mockups/laptop.jpg"
-              alt="Laptop on a desk showing the northlaiyne campaigns screen, with spend, impressions, and a performance chart."
+              alt="Laptop on a desk showing the Northlaiyne campaigns screen, with spend, impressions, and a performance chart."
             />
           </figure>
         </div>
@@ -61,21 +60,21 @@ export default function HomePage() {
             <figure className="mockup-lead">
               <img
                 src="/mockups/campaigns.jpg"
-                alt="northlaiyne campaigns page listing campaign names, daily budgets, and active or paused status."
+                alt="Northlaiyne campaigns page listing campaign names, daily budgets, and active or paused status."
               />
               <figcaption>Campaigns, budgets, and status</figcaption>
             </figure>
             <figure className="mockup-lead">
               <img
                 src="/mockups/reporting.jpg"
-                alt="northlaiyne reporting screen with spend, clicks, conversions, and a performance chart."
+                alt="Northlaiyne reporting screen with spend, clicks, conversions, and a performance chart."
               />
               <figcaption>Reporting for the connected account</figcaption>
             </figure>
             <figure className="mockup-lead">
               <img
                 src="/mockups/connect.jpg"
-                alt="Desktop monitor showing the northlaiyne screen for connecting an ad account."
+                alt="Desktop monitor showing the Northlaiyne screen for connecting an ad account."
               />
               <figcaption>Connecting an ad account</figcaption>
             </figure>

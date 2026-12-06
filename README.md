@@ -19,7 +19,7 @@ Edit `lib/site.ts`.
 | `addressLines` | A real business address |
 | `jurisdiction` | The state or country whose law should govern the terms |
 | `hostingProvider` | Where the **application** (not this marketing site) stores data |
-| `productName` | Set to northlaiyne |
+| `productName` | Set to Northlaiyne |
 
 Then open `tiktokDataUses` in the same file. Delete any row for data your app does not request. Add a row if you request something that is not listed. The homepage and the privacy policy both render this list, so reviewers see the same story in both places.
 

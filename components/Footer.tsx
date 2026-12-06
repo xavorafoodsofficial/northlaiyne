@@ -18,14 +18,30 @@ export function Footer() {
         </div>
         <div>
           <h2>Contact</h2>
-          <ul>
-            <li><a href={site.siteUrl}>{site.domain}</a></li>
-            <li><a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a></li>
+          <ul className="contact-list">
+            <li>
+              <a className="icon-link" href={site.siteUrl}>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                  <path d="M3 12h18M12 3c2.4 2.6 3.6 5.7 3.6 9s-1.2 6.4-3.6 9c-2.4-2.6-3.6-5.7-3.6-9s1.2-6.4 3.6-9z" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                </svg>
+                <span>{site.domain}</span>
+              </a>
+            </li>
+            <li>
+              <a className="icon-link" href={`mailto:${site.supportEmail}`}>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                  <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                </svg>
+                <span>{site.supportEmail}</span>
+              </a>
+            </li>
           </ul>
         </div>
       </div>
       <div className="wrap legal-note">
-        <p>© {new Date().getFullYear()} {site.productName}. Policies last updated {site.updated}.</p>
+        <p>© {new Date().getFullYear()} {site.productName}</p>
       </div>
     </footer>
   );

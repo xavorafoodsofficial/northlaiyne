@@ -6,9 +6,6 @@ import { site } from "@/lib/site";
 
 const links = [
   { href: "/", label: "Home", match: ["/", ""] },
-  { href: "/landing/", label: "Product", match: ["/landing"] },
-  { href: "/privacy/", label: "Privacy", match: ["/privacy", "/privacy-policy"] },
-  { href: "/terms/", label: "Terms", match: ["/terms", "/terms-of-use"] },
 ];
 
 function normalize(pathname: string) {

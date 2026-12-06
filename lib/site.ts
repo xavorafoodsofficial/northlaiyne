@@ -3,7 +3,7 @@
  * The public pages all read from this file.
  */
 export const site = {
-  productName: "northlaiyne",
+  productName: "Northlaiyne",
   legalName: "[Legal entity name]",
   domain: "northlaiyne.com",
   siteUrl: "https://northlaiyne.com",
@@ -14,7 +14,7 @@ export const site = {
   hostingProvider: "[Cloud hosting provider]",
   updated: "December 6, 2026",
   description:
-    "northlaiyne is a business workspace for planning, publishing, and measuring advertising on TikTok advertiser accounts that the customer already controls.",
+    "Northlaiyne is a business workspace for planning, publishing, and measuring advertising on TikTok advertiser accounts that the customer already controls.",
 } as const;
 
 export type DataUse = {
@@ -60,7 +60,7 @@ export const tiktokDataUses: DataUse[] = [
   {
     title: "Business Center billing",
     detail:
-      "Balance, transactions, and billing-group details, and only when the customer opens billing tools or confirms a fund transfer. northlaiyne does not move money unless the customer initiates that action.",
+      "Balance, transactions, and billing-group details, and only when the customer opens billing tools or confirms a fund transfer. Northlaiyne does not move money unless the customer initiates that action.",
   },
   {
     title: "Commerce campaigns",
@@ -70,6 +70,6 @@ export const tiktokDataUses: DataUse[] = [
   {
     title: "Connected profile",
     detail:
-      "Display name and avatar of a TikTok account, and only if the customer uses TikTok Login to show which account is connected. northlaiyne does not ask for or store a TikTok password.",
+      "Display name and avatar of a TikTok account, and only if the customer uses TikTok Login to show which account is connected. Northlaiyne does not ask for or store a TikTok password.",
   },
 ];

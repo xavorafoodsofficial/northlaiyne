@@ -252,13 +252,8 @@ export function PrivacyPolicy() {
 
       <h2>14. Contact</h2>
       <p>
-        {site.legalName}<br />
-        {site.addressLines.map((line) => (
-          <span key={line}>{line}<br /></span>
-        ))}
-        Privacy: <a href={`mailto:${site.privacyEmail}`}>{site.privacyEmail}</a><br />
-        Support: <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a><br />
-        Website: <a href={site.siteUrl}>{site.siteUrl}</a>
+        To ask a question about this policy, or to see or delete your account, email{" "}
+        <a href="mailto:info@northlaiyne.com">info@northlaiyne.com</a>.
       </p>
     </article>
   );
