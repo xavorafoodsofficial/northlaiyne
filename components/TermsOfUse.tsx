@@ -8,8 +8,8 @@ export function TermsOfUse() {
       <h1>Terms of Use</h1>
       <p className="updated">Last updated: {site.updated}</p>
       <p>
-        These terms cover your use of the {site.productName} website, run by {site.legalName}. By using the
-        site, you agree to them. If you do not agree, please do not use the site.
+        These terms cover your use of the {site.productName} website. By using the site, you agree to them.
+        If you do not agree, please do not use the site.
       </p>
 
       <h2>The service</h2>
@@ -60,10 +60,7 @@ export function TermsOfUse() {
       </p>
       <ul>
         <li><a href={`mailto:${site.privacyEmail}`}>{site.privacyEmail}</a></li>
-        <li>{site.phone}</li>
-        {site.addressLines.map((line) => (
-          <li key={line}>{line}</li>
-        ))}
+        <li><a href={site.siteUrl}>{site.siteUrl}</a></li>
       </ul>
     </article>
   );

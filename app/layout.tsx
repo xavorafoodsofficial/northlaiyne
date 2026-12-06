@@ -34,14 +34,7 @@ const jsonLd = {
     "@type": "Organization",
     name: site.legalName,
     email: site.privacyEmail,
-    telephone: site.phone,
     url: site.siteUrl,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Islamabad",
-      addressRegion: "ICT",
-      addressCountry: "PK",
-    },
   },
 };
 

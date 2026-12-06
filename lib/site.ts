@@ -3,13 +3,11 @@
  */
 export const site = {
   productName: "Northlaiyne",
-  legalName: "Xavora Foods",
+  legalName: "Northlaiyne",
   domain: "northlaiyne.com",
   siteUrl: "https://northlaiyne.com",
   privacyEmail: "info@northlaiyne.com",
   supportEmail: "support@northlaiyne.com",
-  phone: "0339 0125900",
-  addressLines: ["Islamabad, ICT, Pakistan"],
   jurisdiction: "Pakistan",
   hostingProvider: "Vercel",
   updated: "December 7, 2026",
