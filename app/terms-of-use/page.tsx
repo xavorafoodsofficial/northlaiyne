@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: `Terms of Use for the ${site.productName} website and TikTok advertising workspace.`,
+  description: `Terms of Use for the ${site.productName} website. The TikTok app is used only for our own advertiser account.`,
   alternates: { canonical: "/terms/" },
 };
 

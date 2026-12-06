@@ -378,6 +378,9 @@ address { font-style: normal; }
   grid-template-columns: repeat(3, 1fr);
   gap: 0.8rem;
 }
+.feature-grid.pair {
+  grid-template-columns: repeat(2, 1fr);
+}
 .band { margin-top: 1.5rem; }
 .band article {
   border-top: 1px solid var(--line);
@@ -408,6 +411,7 @@ address { font-style: normal; }
   .split,
   .contact-grid,
   .feature-grid,
+  .feature-grid.pair,
   .band,
   .metric-row,
   .mockup-grid {

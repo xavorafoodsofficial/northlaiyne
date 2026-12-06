@@ -1,18 +1,18 @@
 /**
- * Replace every bracketed value before you submit the site to TikTok.
- * The public pages all read from this file.
+ * Public pages read from this file.
  */
 export const site = {
   productName: "Northlaiyne",
-  legalName: "[Legal entity name]",
+  legalName: "Xavora Foods",
   domain: "northlaiyne.com",
   siteUrl: "https://northlaiyne.com",
   privacyEmail: "info@northlaiyne.com",
   supportEmail: "support@northlaiyne.com",
-  addressLines: ["[Street address]", "[City, Region, Postal code]", "[Country]"],
-  jurisdiction: "[State or country]",
-  hostingProvider: "[Cloud hosting provider]",
-  updated: "December 6, 2026",
+  phone: "0339 0125900",
+  addressLines: ["Islamabad, ICT, Pakistan"],
+  jurisdiction: "Pakistan",
+  hostingProvider: "Vercel",
+  updated: "December 7, 2026",
   description:
     "Northlaiyne reads and manages its own TikTok campaigns, ad groups, and ads, and reads the advertiser account those ads belong to.",
 } as const;

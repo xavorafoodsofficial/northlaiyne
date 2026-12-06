@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(site.siteUrl),
   title: {
-    default: `${site.productName} — business advertising workspace`,
+    default: site.productName,
     template: `%s · ${site.productName}`,
   },
   description: site.description,
@@ -34,7 +34,14 @@ const jsonLd = {
     "@type": "Organization",
     name: site.legalName,
     email: site.privacyEmail,
+    telephone: site.phone,
     url: site.siteUrl,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Islamabad",
+      addressRegion: "ICT",
+      addressCountry: "PK",
+    },
   },
 };
 

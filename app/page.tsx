@@ -4,23 +4,22 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Home",
-  description:
-    "Northlaiyne is a workspace for planning, publishing, and measuring advertising on accounts a business already controls.",
+  description: site.description,
   alternates: { canonical: "/" },
 };
 
 const capabilities = [
   {
-    title: "Accounts you already manage",
-    text: "See the advertising accounts you are allowed to use, and keep each client’s work in its own space.",
+    title: "Our campaigns",
+    text: "We read and manage our own campaigns, ad groups, and ads.",
   },
   {
-    title: "Campaigns you confirm",
-    text: "Draft campaigns, ad groups, and ads in the workspace. Nothing is published until someone on the account confirms it.",
+    title: "Our advertiser account",
+    text: "The app is used only for the Northlaiyne advertiser account.",
   },
   {
-    title: "Reporting in the same place",
-    text: "Read spend and results for the accounts you connected, next to the plan that produced them.",
+    title: "Results for those ads",
+    text: "We read how the campaigns we run are performing.",
   },
 ];
 
@@ -31,11 +30,10 @@ export default function HomePage() {
         <div className="wrap hero-grid">
           <div>
             <p className="eyebrow">Advertising workspace</p>
-            <h1>Plan, publish, and measure the campaigns you already run.</h1>
+            <h1>Plan, publish, and measure the campaigns we run.</h1>
             <p className="lede">
-              {site.productName} lets a business connect advertising accounts it is allowed to manage,
-              then plan, publish, and measure campaigns from one place. Access is granted on the
-              platform’s own authorization screen and can be turned off at any time.
+              {site.productName} reads and manages its own TikTok campaigns, ad groups, and ads, and reads
+              the {site.productName} advertiser account. We do not manage ads for any other business.
             </p>
             <div className="btn-row">
               <Link className="btn btn-primary" href="/privacy/">Privacy Policy</Link>
@@ -54,9 +52,9 @@ export default function HomePage() {
         <div className="wrap">
           <div className="section-head">
             <h2 id="workspace-heading">Inside the workspace</h2>
-            <p>Campaigns, performance, and the step where a customer connects an account.</p>
+            <p>Campaigns, budgets, and results for our own ads.</p>
           </div>
-          <div className="feature-grid">
+          <div className="feature-grid pair">
             <figure className="mockup-lead">
               <img
                 src="/mockups/campaigns.jpg"
@@ -69,14 +67,7 @@ export default function HomePage() {
                 src="/mockups/reporting.jpg"
                 alt="Northlaiyne reporting screen with spend, clicks, conversions, and a performance chart."
               />
-              <figcaption>Reporting for the connected account</figcaption>
-            </figure>
-            <figure className="mockup-lead">
-              <img
-                src="/mockups/connect.jpg"
-                alt="Desktop monitor showing the Northlaiyne screen for connecting an ad account."
-              />
-              <figcaption>Connecting an ad account</figcaption>
+              <figcaption>Results for our campaigns</figcaption>
             </figure>
           </div>
         </div>
@@ -87,8 +78,8 @@ export default function HomePage() {
           <div className="section-head">
             <h2>What the application does</h2>
             <p>
-              {site.productName} is a tool for advertisers and the agencies that work for them.
-              It is a business workspace, not a consumer social network.
+              {site.productName} is used only for the {site.productName} advertiser account.
+              It is not a tool for managing ads for other businesses.
             </p>
           </div>
           <div className="feature-grid">
@@ -103,42 +94,16 @@ export default function HomePage() {
       </section>
 
       <section className="section">
-        <div className="wrap split">
-          <article className="card">
-            <h2>How a connection works</h2>
-            <ol className="plain-list">
-              <li>Someone signs in to {site.productName} with their work account.</li>
-              <li>They choose to connect an advertising account and leave for that platform’s authorization page.</li>
-              <li>The platform lists the permissions. They can refuse.</li>
-              <li>If they agree, they return and pick the account to use.</li>
-              <li>An admin can disconnect it later from the workspace.</li>
-            </ol>
-          </article>
+        <div className="wrap">
           <article className="card">
             <h2>What we do not do</h2>
             <ul className="plain-list">
-              <li>We do not ask for or store a platform password.</li>
-              <li>We do not sell account data or share it with data brokers.</li>
-              <li>We do not use connected-account data to advertise {site.productName}.</li>
-              <li>We do not use that data to train general-purpose AI models.</li>
-              <li>We do not act on an account the customer has not authorized.</li>
+              <li>We do not manage ads for any other business.</li>
+              <li>We do not sell TikTok advertising data.</li>
+              <li>We do not use information from this website to build TikTok audiences.</li>
+              <li>We do not ask for or store a TikTok password.</li>
             </ul>
           </article>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="wrap">
-          <div className="support-strip">
-            <p>
-              <strong>Website</strong>
-              <a href={site.siteUrl}>{site.domain}</a>
-            </p>
-            <p>
-              <strong>Support</strong>
-              <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>
-            </p>
-          </div>
         </div>
       </section>
     </>
